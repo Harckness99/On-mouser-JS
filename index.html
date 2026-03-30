@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<!-- Indica que el documento usa HTML5 -->
+
+<html lang="es">
+<head>
+    <!-- Configuración básica del documento -->
+    <meta charset="UTF-8">
+    <!-- Permite usar caracteres especiales como acentos, ñ, etc. -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Hace que la página se adapte correctamente a celulares y tablets -->
+
+    <title>Nike</title>
+    <!-- Título que aparecerá en la pestaña del navegador -->
+
+    <link rel="stylesheet" href="/CSS/styles.css">
+    <!-- Enlace al archivo principal de estilos -->
+</head>
+
+<body>
+    <!-- ===================================================== -->
+    <!-- CONTENEDOR PRINCIPAL -->
+    <!-- ===================================================== -->
+    <div class="container">
+
+        <!-- ================================================= -->
+        <!-- LISTA DE MINIATURAS / THUMBNAILS -->
+        <!-- ================================================= -->
+        <ul class="thum">
+            <!-- 
+                Cada <li> contiene una miniatura del zapato.
+                onmouseover ejecuta la función imgURL()
+                cuando el usuario pasa el mouse encima.
+            -->
+
+            <li onmouseover="imgURL('/img/shoes1.png')">
+                <img src="/img/shoes1.png">
+            </li>
+
+            <li onmouseover="imgURL('/img/shoes2.png')">
+                <img src="/img/shoes2.png">
+            </li>
+
+            <li onmouseover="imgURL('/img/shoes3.png')">
+                <img src="/img/shoes3.png">
+            </li>
+        </ul>
+
+        <!-- ================================================= -->
+        <!-- CAJA PRINCIPAL DEL PRODUCTO -->
+        <!-- ================================================= -->
+        <div class="imgBox">
+
+            <!-- Nombre del producto -->
+            <h2>Nike Air Zoom</h2>
+
+            <!-- Imagen principal del producto -->
+            <img src="/img/shoes1.png">
+
+            <!-- ================================================= -->
+            <!-- TALLAS DISPONIBLES -->
+            <!-- ================================================= -->
+            <ul class="size">
+                <span>Size</span>
+                <!-- Etiqueta de texto para indicar que la lista es de tallas -->
+
+                <li>7</li>
+                <li>8</li>
+                <li>9</li>
+                <li>10</li>
+                <!-- Cada <li> representa una talla disponible -->
+            </ul>
+
+            <!-- Botón de acción -->
+            <a href="#" class="btn">Add to Card</a>
+            <!-- OJO: aquí probablemente querías escribir "Add to Cart" -->
+        </div>
+    </div>
+
+    <!-- Archivo JavaScript del proyecto -->
+    <script src="/index.js"></script>
+</body>
+</html>
